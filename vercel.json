@@ -11,7 +11,7 @@
     },
     {
       "path": "/api/cron/review-requests",
-      "schedule": "* * * * *"
+      "schedule": "0 11 * * *"
     }
   ]
 }
