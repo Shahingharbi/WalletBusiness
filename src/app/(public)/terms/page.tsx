@@ -74,10 +74,10 @@ export default function TermsPage() {
       </h2>
       <p>
         L&apos;abonnement commerçant est facturé mensuellement ou annuellement
-        selon la formule choisie. Les tarifs sont indiqués sur la page Tarifs
-        du site. Toute résiliation prend effet à la fin de la période déjà
-        payée. Aucun remboursement au prorata n&apos;est accordé pour une
-        résiliation en cours de période.
+        selon la formule choisie. Les tarifs sont communiqués au Commerçant
+        avant toute souscription. Toute résiliation prend effet à la fin de
+        la période déjà payée. Aucun remboursement au prorata n&apos;est
+        accordé pour une résiliation en cours de période.
       </p>
 
       <h2 className="text-xl font-semibold mt-8 mb-3">

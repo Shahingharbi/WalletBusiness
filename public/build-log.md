@@ -5,6 +5,15 @@
 
 ---
 
+## 2026-12-18 — Plus de tarifs sur le site
+
+- Section **Tarifs** retirée de la page d'accueil (`PricingSection.tsx` supprimé), ainsi que les liens « Tarifs » du menu et du pied de page.
+- JSON-LD : bloc `Product` + `AggregateOffer` (99–299 €) retiré, pour que Google n'affiche plus de prix.
+- CGU art. 6 : « tarifs indiqués sur la page Tarifs » → « tarifs communiqués au Commerçant avant toute souscription ».
+- Inchangé : offres et prix dans `lib/billing.ts` (page `/settings/billing`, checkout Stripe), bandeau « 1er mois offert ».
+
+---
+
 ## 2026-10-28 (soir) — /essai : cas Chicken Spot, visuels par type, 100 % offres gratuites
 
 ### Retours client appliqués

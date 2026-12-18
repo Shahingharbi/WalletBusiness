@@ -5,7 +5,8 @@ import { LandingShell } from "./landing-shell";
 const SITE_URL = process.env.NEXT_PUBLIC_APP_URL ?? "https://aswallet.fr";
 
 // JSON-LD structured data — helps Google build rich result cards for the
-// brand, the product offering and the site's search box.
+// brand and the site. Pas de bloc Product/offers : les prix ne sont plus
+// publiés sur le site (donnés par le conseiller en rendez-vous).
 const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
@@ -33,21 +34,6 @@ const jsonLd = {
       name: "aswallet",
       inLanguage: "fr-FR",
       publisher: { "@id": `${SITE_URL}#organization` },
-    },
-    {
-      "@type": "Product",
-      name: "aswallet",
-      description:
-        "Carte de fidélité digitale pour commerces de proximité, compatible Apple Wallet et Google Wallet.",
-      brand: { "@id": `${SITE_URL}#organization` },
-      offers: {
-        "@type": "AggregateOffer",
-        priceCurrency: "EUR",
-        lowPrice: "99",
-        highPrice: "299",
-        offerCount: 3,
-        url: `${SITE_URL}/#pricing`,
-      },
     },
   ],
 };
